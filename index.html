@@ -1,1 +1,58 @@
-<h1>Wall Bot Dashboard</h1><p>Online</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wall Bot Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Wall Bot Dashboard</h1>
+      <p class="subtitle">Personal micro-bot telemetry</p>
+    </div>
+    <div class="clock-box">
+      <div id="clock" class="clock">--:--</div>
+      <div id="date" class="date">Loading date...</div>
+    </div>
+  </header>
+
+  <main class="grid">
+    <section class="card" id="electricity-card">
+      <div class="card-header">
+        <h2>Electricity</h2>
+        <span class="badge" id="elec-status">Mock</span>
+      </div>
+      <div class="hero-metric" id="elec-current">-- c/kWh</div>
+      <ul class="feed-list" id="elec-list"></ul>
+    </section>
+
+    <section class="card" id="ai-news-card">
+      <div class="card-header">
+        <h2>AI News</h2>
+        <span class="badge" id="news-status">Mock</span>
+      </div>
+      <ul class="feed-list" id="news-list"></ul>
+    </section>
+
+    <section class="card" id="deals-card">
+      <div class="card-header">
+        <h2>Deals</h2>
+        <span class="badge" id="deals-status">Mock</span>
+      </div>
+      <ul class="feed-list" id="deals-list"></ul>
+    </section>
+
+    <section class="card" id="bots-card">
+      <div class="card-header">
+        <h2>Bot Status</h2>
+        <span class="badge">Local</span>
+      </div>
+      <ul class="feed-list" id="bots-list"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
